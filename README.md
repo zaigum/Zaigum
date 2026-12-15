@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Zaigum Naseem, full stack developer in Lahore">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaigum/Zaigum/main/header-dark.svg">
+  <img src="https://raw.githubusercontent.com/zaigum/Zaigum/main/header-light.svg" width="100%" alt="Zaigum Naseem, full stack developer in Lahore">
 </picture>
 </p>
 
@@ -31,12 +31,7 @@ Built with JavaScript on Manifest V3.
 
 ## Tech stack
 
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,redux,tailwind,dotnet,cs,mysql,firebase,git&theme=dark">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,redux,tailwind,dotnet,cs,mysql,firebase,git&theme=light" alt="React, Next.js, TypeScript, Redux, Tailwind CSS, .NET, C#, MySQL, Firebase and Git">
-</picture>
-</p>
+![React, Next.js, TypeScript, Redux, Tailwind CSS, .NET, C#, MySQL, Firebase and Git](https://skillicons.dev/icons?i=react,nextjs,ts,redux,tailwind,dotnet,cs,mysql,firebase,git&theme=dark)
 
 | Layer | What I use |
 | :-- | :-- |
